@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathlight Community Services | Family & Guardian Transition Resource</title>
+    <link rel="icon" type="image/x-icon" href="https://static.mipath.org/assets/shared/images/favicon.ico">
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="src/output1.css">
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        cream: {
+                            50: '#FAF8F5',
+                            100: '#F4F0E8',
+                            200: '#E8E1D3',
+                        },
+                        teal: {
+                            800: '#115E59',
+                            900: '#134E4A',
+                            950: '#0F3D3A',
+                        },
+                        sage: {
+                            50: '#F2F9F7',
+                            100: '#E6F4F1',
+                            200: '#CCE8E2',
+                        },
+                        amber: {
+                            100: '#FEF3C7',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                            700: '#B45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF8F5;
+            color: #1E293B;
+        }
+        /* Subtle warm paper dot texture */
+        .hero-pattern {
+            background-image: radial-gradient(#134E4A 0.75px, transparent 0.75px);
+            background-size: 26px 26px;
+            opacity: 0.04;
+        }
+        /* Letter subtle elevation */
+        .letter-card {
+            box-shadow: 0 20px 45px -15px rgba(15, 61, 58, 0.08), 0 4px 12px -2px rgba(15, 61, 58, 0.04);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-teal-900 selection:text-white text-base">
+
+    <!-- Clean, Focused Top Header (Brand Logo + Reassuring Family Resource Badge & Phone) -->
+    <header class="sticky top-0 z-40 bg-cream-50/95 backdrop-blur-md border-b border-cream-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-between items-center py-4 gap-4">
+                <!-- Brand Logo with Custom Lantern & Home Roof SVG Motif -->
+                <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
+                    <div class="w-12 h-12 rounded-2xl bg-teal-900 flex items-center justify-center shadow-sm group-hover:bg-teal-950 transition-colors">
+                     <img src="https://static.mipath.org/assets/shared/transwhite.png" alt="Pathlight Community Services" />
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-xl text-teal-950 tracking-tight block leading-none">Pathlight</span>
+                        <span class="text-xs font-semibold text-teal-800 tracking-wider uppercase block mt-1">Community Services</span>
+                    </div>
+                </a>
+
+                <!-- Reassuring Subtitle Badge & Direct Family Helpline -->
+                <div class="flex items-center gap-3 sm:gap-5">
+                    <span class="hidden sm:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sage-100 text-teal-900 text-xs font-semibold border border-sage-200">
+                        <i data-lucide="heart" class="w-3.5 h-3.5 text-amber-600 fill-amber-600"></i>
+                        <span>Family &amp; Guardian Transition Resource</span>
+                    </span>
+                    <a href="tel:15177983081" class="inline-flex items-center gap-2 text-sm font-semibold text-teal-950 hover:text-amber-700 bg-white border border-cream-200 px-4 py-2.5 rounded-xl shadow-xs transition-colors">
+                        <i data-lucide="phone" class="w-4 h-4 text-amber-600"></i>
+                        <span>(517) 798-3081</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Welcoming Hero Banner -->
+    <section class="relative overflow-hidden pt-12 pb-10 sm:pt-16 sm:pb-12">
+        <div class="absolute inset-0 hero-pattern pointer-events-none"></div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-100/80 text-amber-700 text-xs sm:text-sm font-semibold mb-5">
+                <i data-lucide="shield-check" class="w-4 h-4 text-amber-600"></i>
+                <span>Supporting Your Loved One Every Step of the Way</span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl text-teal-950 leading-[1.18] tracking-tight mb-5">
+                Continuing Care, Familiar Faces, and Peace of Mind.
+            </h1>
+        </div>
+    </section>
+
+    <!-- 2. Statement from the Executive Director (Featured Prominently Right in Front) -->
+    <section aria-labelledby="ed-letter-heading" class="py-6 sm:py-10 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <article class="bg-white rounded-3xl border border-cream-200 border-t-4 border-t-teal-900 letter-card p-6 sm:p-10 md:p-12 relative">
+                
+                <!-- Letter Header / Executive Info -->
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 mb-7 border-b border-cream-200">
+                    <div class="flex items-center gap-4">
+                        <!-- Executive Portrait Monogram Avatar -->
+                        <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-teal-900 to-teal-950 text-amber-100 flex items-center justify-center font-display font-bold text-xl tracking-wide shadow-sm shrink-0 border-2 border-amber-500/30">
+                            SB
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-amber-700 block mb-0.5">A Message to Families &amp; Guardians</span>
+                            <h2 id="ed-letter-heading" class="font-display font-bold text-xl sm:text-2xl text-teal-950">
+                                From Our Executive Director
+                            </h2>
+                            <p class="text-sm text-slate-600">Scott Brown • Executive Director, Pathlight Community Services</p>
+                        </div>
+                    </div>
+
+                    <div class="self-start sm:self-center">
+                        <span class="inline-flex items-center gap-1.5 text-xs font-medium text-teal-900 bg-sage-100 px-3 py-1.5 rounded-lg">
+                            <i data-lucide="calendar-check" class="w-3.5 h-3.5 text-teal-800"></i>
+                            <span>Transition Update</span>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Heartfelt Letter Body -->
+                <div class="space-y-5 text-slate-700 text-base sm:text-[1.075rem] leading-[1.78]">
+                    <p class="font-medium text-teal-950">
+                        Dear Individuals we will soon serve, Families, and Guardians,
+                    </p>
+
+                    <p>
+                        We are excited to introduce ourselves as the upcoming new provider of services at the Tipton,
+                        Russell Road, Marvin Drive, and Westhaven group homes. We are honored to have the
+                        opportunity to become part of the lives of the individuals who call these houses home, and we
+                        look forward to getting to know each of you.
+                    </p>
+
+                    <!-- Reassurance Callout Box Inside Letter -->
+                    <div class="bg-sage-50 border-l-4 border-teal-900 rounded-r-2xl p-5 my-6 space-y-2">
+                        <p class="font-display font-bold text-teal-950 text-base sm:text-lg">
+                            We understand that a change in provider can bring a mix of emotions and questions.
+                        </p>
+                        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                            A home is
+                            more than just a place to live - it is where people build relationships, establish routines, feel
+                            comfortable, and find a sense of belonging. We recognize how important that stability is, and we
+                            want you to know that the well-being, happiness, and individual needs of each person will be at
+                            the heart of everything we do.
+                        </p>
+                    </div>
+
+                    <p>
+                        As we begin this transition, our goal is to make the process as comfortable and seamless as
+                            possible. We look forward to learning about each individual - what they enjoy, what is
+                            important to them, their daily routines, their goals, and the people who matter most in their lives.
+                            We believe the best support comes from listening, building trust, and treating everyone with
+                            kindness, dignity, respect, and compassion.
+                    </p>
+
+                    <p>
+                        We also look forward to building relationships with families and guardians. Your insight,
+                            experiences, and involvement are incredibly valuable, and we want you to feel comfortable
+                            reaching out to us, sharing concerns, asking questions, and being part of the journey. We believe
+                            working together is the best way to ensure each person feels supported, valued, and at home.
+                    </p>
+
+                    <p>
+                        While there may be some changes as we transition to a new provider, our commitment is to make
+                        this a positive experience and to keep the focus where it belongs - on the people who live in the
+                        home. We hope to earn your trust through our actions, our communication, and the care we
+                        provide every day.
+                    </p>
+
+                    <p>
+                        Thank you for welcoming us into this important role. We are truly looking forward to meeting
+                      you, getting to know you, and beginning this journey together.
+                    </p>
+                    
+                    <p>
+                        If you have any questions or would simply like to talk with us, please don&#39;t hesitate to reach out
+                        to our Lenawee County District Supervisor Greg Pfeiffer at
+                        <a href="tel:+15177983081" class="font-semibold text-teal-900 underline decoration-amber-500 decoration-2 underline-offset-4 hover:text-amber-700 transition-colors">(517) 798-3081</a>
+                        or
+                        <a href="mailto:greg@mipath.org" class="font-semibold text-teal-900 underline decoration-amber-500 decoration-2 underline-offset-4 hover:text-amber-700 transition-colors">greg@mipath.org<a>.
+                    </p>
+                </div>
+
+                <!-- Signature Block -->
+                <div class="mt-8 pt-6 border-t border-cream-200 flex flex-col sm:flex-row sm:items-end justify-between gap-6">
+                    <div>
+                        <p class="text-slate-600 text-sm mb-2">Warm regards,</p>
+                        <!-- Clean stylized signature SVG -->
+                        <div class="font-display italic font-bold text-2xl text-teal-900 tracking-tight mb-1">
+                            Scott Brown
+                        </div>
+                        <p class="text-sm text-slate-600">Executive Director, Pathlight Community Services</p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-3">
+                        <a href="#faq" class="inline-flex items-center gap-2 bg-teal-900 hover:bg-teal-950 text-white font-semibold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Read Family FAQs Below</span>
+                            <i data-lucide="arrow-down" class="w-4 h-4 text-amber-400"></i>
+                        </a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 3. Family & Guardian Frequently Asked Questions (FAQ Section) -->
+    <section id="faq" class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="font-display font-bold text-2xl sm:text-4xl text-teal-950 mt-2">
+                    Family &amp; Guardian Frequently Asked Questions
+                </h2>
+            </div>
+
+            <!-- Permanently Expanded FAQ Cards List -->
+            <div id="faq-list" class="space-y-5">
+
+                <!-- FAQ 1: Moving -->
+                <article class="bg-white border border-cream-200 rounded-2xl p-6 sm:p-8 shadow-xs">
+                    <div class="flex items-start gap-3.5 pb-3.5 border-b border-cream-100">
+                        <span class="w-8 h-8 rounded-xl bg-sage-100 text-teal-900 flex items-center justify-center shrink-0 mt-0.5">
+                            <i data-lucide="home" class="w-4 h-4"></i>
+                        </span>
+                        <h3 class="font-display font-bold text-lg sm:text-xl text-teal-950">
+                            Will the current staff continue working in the home?
+                        </h3>
+                    </div>
+                    <div class="pt-4 text-base text-slate-700 leading-relaxed">
+                        Pathlight is actively working to interview current CCH staff members with the goal of retaining as many existing team members as possible and minimizing staff turnover. We understand the importance of consistency and familiar caregivers in providing quality care and supporting our residents through this transition.
+                    </div>
+                </article>
+                <!-- FAQ 5: Visiting -->
+                <article class="bg-white border border-cream-200 rounded-2xl p-6 sm:p-8 shadow-xs">
+                    <div class="flex items-start gap-3.5 pb-3.5 border-b border-cream-100">
+                        <span class="w-8 h-8 rounded-xl bg-sage-100 text-teal-900 flex items-center justify-center shrink-0 mt-0.5">
+                            <i data-lucide="calendar-heart" class="w-4 h-4"></i>
+                        </span>
+                        <h3 class="font-display font-bold text-lg sm:text-xl text-teal-950">
+                            Can Guardians/family members continue visiting as usual?
+                        </h3>
+                    </div>
+                    <div class="pt-4 text-base text-slate-700 leading-relaxed">
+                        <strong>Yes, always.</strong> Guardians/family members may continue following the current visiting schedule and arrangements already in place.
+                    </div>
+                </article>
+
+                <!-- FAQ 8: Where to send Cost of Care payments -->
+                <article class="bg-white border border-cream-200 rounded-2xl p-6 sm:p-8 shadow-xs">
+                    <div class="flex items-start gap-3.5 pb-3.5 border-b border-cream-100">
+                        <span class="w-8 h-8 rounded-xl bg-sage-100 text-teal-900 flex items-center justify-center shrink-0 mt-0.5">
+                            <i data-lucide="mail" class="w-4 h-4"></i>
+                        </span>
+                        <h3 class="font-display font-bold text-lg sm:text-xl text-teal-950">
+                            Where should cost of care payments be sent?
+                        </h3>
+                    </div>
+                    <div class="pt-4 text-base text-slate-700 leading-relaxed">
+                        <p class="mb-3">Please mail all cost of care payments to:</p>
+                        <address class="not-italic bg-cream-50 border border-cream-200 rounded-xl p-4 text-slate-800 font-medium inline-block">
+                            Pathlight Community Services<br>
+                            PO Box 749<br>
+                            Adrian, MI 49221
+                        </address>
+                    </div>
+                </article>
+                
+                                <!-- FAQ 10: When payments are due & Benefits Manager contact -->
+                <article class="bg-white border border-cream-200 rounded-2xl p-6 sm:p-8 shadow-xs">
+                    <div class="flex items-start gap-3.5 pb-3.5 border-b border-cream-100">
+                        <span class="w-8 h-8 rounded-xl bg-sage-100 text-teal-900 flex items-center justify-center shrink-0 mt-0.5">
+                            <i data-lucide="calendar" class="w-4 h-4"></i>
+                        </span>
+                        <h3 class="font-display font-bold text-lg sm:text-xl text-teal-950">
+                            When are payments due, and who can I contact with billing or benefits questions?
+                        </h3>
+                    </div>
+                    <div class="pt-4 text-base text-slate-700 leading-relaxed space-y-3">
+                        <p>
+                            Cost of care payments are due on the <strong>1st of each month</strong>.
+                        </p>
+                        <div class="bg-cream-50 border border-cream-200 rounded-xl p-4 text-sm sm:text-base text-slate-800 space-y-1">
+                            <p class="font-bold text-teal-950">Becky Willnow — Benefits Manager</p>
+                            <p>PO Box 749, Adrian, MI 49221</p>
+                            <p>Phone: <a href="tel:+17344390464,206" class="font-semibold text-teal-900 underline decoration-amber-500 decoration-2 underline-offset-4 hover:text-amber-700">(734) 439-0464 ext. 206</a></p>
+                            <p>Fax: (734) 439-0595</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- FAQ 9: Auto withdrawal availability -->
+                <article class="bg-white border border-cream-200 rounded-2xl p-6 sm:p-8 shadow-xs">
+                    <div class="flex items-start gap-3.5 pb-3.5 border-b border-cream-100">
+                        <span class="w-8 h-8 rounded-xl bg-sage-100 text-teal-900 flex items-center justify-center shrink-0 mt-0.5">
+                            <i data-lucide="credit-card" class="w-4 h-4"></i>
+                        </span>
+                        <h3 class="font-display font-bold text-lg sm:text-xl text-teal-950">
+                            Can payments be set up for auto withdrawal each month?
+                        </h3>
+                    </div>
+                    <div class="pt-4 text-base text-slate-700 leading-relaxed">
+                        <strong>No, unfortunately we do not have automatic withdrawal available at this time.</strong> Payments should be mailed each month to our Adrian PO Box address.
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Warm Closing Family & Guardian Contact Card & Footer -->
+    <footer class="pt-6 pb-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto">
+            <div class="mt-8 text-center text-xs sm:text-sm text-slate-500 space-y-1">
+                <p class="font-semibold text-teal-950">Pathlight Community Services</p>
+                <p>Compassionate, Person-Centered Adult Foster Care • Partnering with Families &amp; Guardians</p>
+            </div>
+        </div>
+    </footer>
+    <!-- JavaScript for Icons & Callback Modal -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
